@@ -49,6 +49,11 @@ My Veralith & Her Circle of AI Friends is a multi-agent AI companion system wher
 * **Open-Source AI Community:** Inspired by open-source multi-agent frameworks, character-driven LLM experiments, and creators exploring creative human-AI collaboration.
 
 ---
+---
+
+## For Classmates & Peer Reviewers
+
+Welcome! Thank you for taking the time to explore **My Veralith & Her Circle of AI Friends**. Feedback, thoughts, and constructive ideas from fellow *Building AI* learners are always welcome—feel free to open an **Issue** on this repository if you'd like to share your impressions or discuss multi-agent AI companions!
 
 ## Copyright
 
