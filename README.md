@@ -1,5 +1,5 @@
 Markdown
-# My Veralith & Her Circle of AI Friends
+## My Veralith & Her Circle of AI Friends
 
 Final project for the Building AI course
 
