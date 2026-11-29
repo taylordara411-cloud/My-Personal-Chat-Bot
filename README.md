@@ -48,3 +48,8 @@ My Veralith & Her Circle of AI Friends is a multi-agent AI companion system wher
 * **Building AI Course:** Developed as the final project for the *Building AI* course by MinnaLearn and the University of Helsinki, which provided the foundational concepts and README template.
 * **Open-Source AI Community:** Inspired by open-source multi-agent frameworks, character-driven LLM experiments, and creators exploring creative human-AI collaboration.
 
+---
+
+## Copyright
+
+Copyright © 2026 DARA TAYLOR. All rights reserved.
