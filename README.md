@@ -1,82 +1,50 @@
-markdown
+Markdown
 # My Veralith & Her Circle of AI Friends
 
-A compassionate, radically honest multi-agent AI companion designed to help overcome emotional breakdowns, build self-esteem, achieve dreams through strict time-scheduled steps, and support sustainable weight-loss milestones.
+Final project for the Building AI course
 
-## Overview
+## Summary
 
-Rather than acting as a single generic chatbot, **Veralith** acts as a primary AI best friend who coordinates a circle of three specialized AI personas. Each friend steps in dynamically based on what you need in the moment—and can introduce themselves and share their philosophy whenever you ask.
+My Veralith & Her Circle of AI Friends is a multi-agent AI companion system where a central guide, Veralith, collaborates with specialized AI personas to offer creative brainstorming, personalized support, and engaging daily dialogue.
 
-### The AI Friend Circle
-* **Veralith (Primary Companion & Truth-Teller):** Offers deep compassion during emotional breakdowns, followed by blunt, unvarnished honesty to help stop excuses and keep you moving forward.
-* **Lumenisra (Emotional Resilience Guide):** Walks you through calming grounding exercises during anxiety or emotional overwhelm and helps rebuild self-esteem.
-* **Temporaex (Time-Blocked Schedule Planner):** Turns big dreams into numbered, hour-by-hour action steps with strict deadlines to keep you on point.
-* **Vitalorin (Weight & Wellness Coach):** Tracks daily nutrition, hydration, and movement milestones to help you reach your ideal weight safely.
+## Background
 
----
+* **The Problem:** Most current AI assistants feel overly transactional, robotic, or generic. While single-prompt chatbots can answer questions, users often struggle to get varied perspectives, creative inspiration, or emotionally resonant dialogue from a one-size-fits-all interface. Furthermore, isolation and creative blocks are common everyday challenges where having a dynamic "sounding board" makes a huge difference.
+* **Personal Motivation:** I wanted to explore how AI can move beyond cold utility and become a more relatable, imaginative, and collaborative experience. Giving AI distinct personas makes technology feel more approachable and tailored to different moods and tasks.
+* **Why It Matters:** As AI becomes part of our daily routines, designing systems that balance practical helpfulness with human-centric warmth and multi-perspective thinking is essential for meaningful human-AI interaction.
 
-## Architecture & AI Techniques
+## How is it used?
 
-* **Foundation Model & Alignment:** Built on a frontier Transformer Large Language Model (LLM) aligned with Reinforcement Learning from Human Feedback (RLHF) and Direct Preference Optimization (DPO) for natural warmth and directness.
-* **Multi-Agent Intent Routing:** An intent classification router analyzes each incoming message and dynamically switches active system personas (`Veralith`, `Lumenisra`, `Temporaex`, or `Vitalorin`).
-* **Persistent Context & Memory:** Stores baseline health targets, hydration goals, active dreams, and deadlines so every AI friend shares consistent context across sessions.
-* **Safety & Ethical Guardrails:** Maintains clear boundaries reminding users that Veralith and her circle are AI companions rather than licensed medical doctors or mental health therapists.
+* **Context & Users:** This project is designed for everyday users, writers, learners, and anyone looking for a personalized digital workspace or creative companion.
+* **User Experience:** A user opens the interface and chats directly with Veralith. Depending on the topic—whether planning a project, working through a creative block, or having a casual chat—Veralith collaborates with her AI friends to offer diverse viewpoints, encouragement, and structured advice.
+* **Who Is Affected:** Individual users benefit from a more engaging, adaptable tool that reduces cognitive load and sparks creativity. At the same time, it encourages thoughtful reflection on how people form habits and expectations around conversational AI.
 
----
+## Data sources and AI methods
 
-## Quick Start
+* **Data Sources:**
+  * Custom persona profiles, lore, and behavioral guidelines (system prompts) defining Veralith and each member of her circle.
+  * User-provided context, conversation history, and personal preferences stored locally or within session memory to maintain continuity.
+  * Curated knowledge bases or reference documents depending on each AI friend's specialty (e.g., creative writing prompts, productivity frameworks, or general trivia).
+* **AI Methods:**
+  * **Large Language Models (LLMs):** Used as the conversational backbone to generate natural, context-aware dialogue.
+  * **Prompt Engineering & Persona Conditioning:** Crafting distinct system instructions so each AI friend maintains a consistent voice, tone, and role without blending together.
+  * **Multi-Agent Orchestration / Routing:** A lightweight intent-routing mechanism where Veralith recognizes when a user's request would benefit from a specific friend's expertise and smoothly invites them into the conversation.
+  * **Retrieval-Augmented Generation (RAG) & Memory Management:** Summarizing past interactions so Veralith and her circle remember ongoing projects, user goals, and past discussions.
 
-### Option 1: No-Code Setup (Google AI Studio)
-1. Open [Google AI Studio](https://google.com) and create a new **Chat prompt**.
-2. Paste the **Veralith Master Prompt** into the **System instructions** box at the top.
-3. Select a Gemini model (such as **Gemini Flash** or **Gemini Pro**) and click **Save**.
-4. Send your first message:
-   > *"Hi Veralith! Please introduce me to Lumenisra, Temporaex, and Vitalorin so I can learn about each of them, and then ask me about my ideal weight and my biggest dream so we can build my first schedule."*
+## Challenges
 
-### Option 2: Run the Python Prototype
+* **Not a Replacement for Human Connection:** While Veralith and her circle are designed to be supportive and engaging, they are software tools—not substitutes for real human friendships, emotional relationships, or professional mental health care.
+* **Context & Memory Limits:** Keeping multiple AI personas consistent over long conversations without exceeding token limits or causing personas to "bleed" into one another is an ongoing technical challenge.
+* **Accuracy & Hallucinations:** Like all generative AI systems, the personas can occasionally generate inaccurate information, requiring users to verify factual claims independently.
 
-#### 1. Prerequisites
-* Python 3.9+
-* An OpenAI API key
+## What next?
 
-#### 2. Installation
-```bash
-pip install openai
-```
-
-#### 3. Set Your API Key
-**macOS / Linux:**
-```bash
-export OPENAI_API_KEY="your-api-key-here"
-```
-
-**Windows (Command Prompt):**
-```cmd
-set OPENAI_API_KEY="your-api-key-here"
-```
-
-#### 4. Run the Script
-Save the Python prototype as `veralith.py` and run:
-```bash
-python veralith.py
-```
-
----
-
-## Limitations & Ethical Considerations
-* **Not a Medical or Clinical Substitute:** Veralith and her circle do not replace licensed mental health therapy, emergency crisis intervention, or certified medical and nutritional supervision.
-* **Simulated Empathy:** Responses are generated by statistical language patterns rather than genuine human feelings or lived experiences.
-* **Privacy & Healthy Boundaries:** Personal health, schedule, and emotional data should be stored securely, and AI companionship is intended to complement—not replace—real-world human relationships.
-
----
-
-## Future Roadmap
-* **Real-Time Voice Personas:** Distinct natural voices for Veralith, Lumenisra, Temporaex, and Vitalorin.
-* **Calendar & Fitness Integrations:** Automated deadline reminders and weight/hydration milestone tracking.
-* **Local Community Discovery:** Suggestions for local fitness classes, hobby groups, and support communities.
-
----
+* **Expanding the Circle:** Adding new AI friends with specialized skills (such as a coding mentor, a language-learning partner, or a mindfulness guide) and letting users customize their own circle members.
+* **Voice & Visual Avatars:** Integrating text-to-speech (TTS) with distinct voices and custom character illustrations so each friend feels visually and audibly unique.
+* **Interactive Group Discussions:** Allowing multiple AI friends to debate or brainstorm together in real time while the user moderates or chimes in.
 
 ## Acknowledgments
-* Inspired by the foundational AI concepts and ethical guidelines taught in the **Elements of AI** course by **MinnaLearn** and the **University of Helsinki**.
-* Multi-agent routing and memory concepts inspired by open-source frameworks such as **LangGraph**, **CrewAI**, and **Mem0**.
+
+* **Building AI Course:** Developed as the final project for the *Building AI* course by MinnaLearn and the University of Helsinki, which provided the foundational concepts and README template.
+* **Open-Source AI Community:** Inspired by open-source multi-agent frameworks, character-driven LLM experiments, and creators exploring creative human-AI collaboration.
+
